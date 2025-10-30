@@ -20,6 +20,7 @@
             curl
             wget
             openssl_3
+            bash
        ]; # whatever you need
       };
     };
