@@ -5,5 +5,6 @@ edition = "2024"
 
 [dependencies]
 apa102-spi = "0.5.1"
+clap = { version = "4.5.51", features = ["derive"] }
 linux-embedded-hal = { version = "0.4.0", features = ["async-tokio"] }
 smart_led_effects = "0.1.8"
